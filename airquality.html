@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Air Quality Detector</title>
+
+    <link rel="stylesheet" href="airquality.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 AI Air Quality Detector</h1>
+        <p>Monitor air quality and protect your health</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name (e.g. Pune)"
+            >
+            <button id="searchBtn">Check Air Quality</button>
+        </section>
+
+        <p id="message">Enter a city to check its air quality.</p>
+
+        <section class="dashboard">
+
+            <div class="aqi-card">
+                <h2>Air Quality Index</h2>
+                <div id="aqiValue">--</div>
+                <h3 id="aqiStatus">Waiting for data</h3>
+                <p id="cityName">City: --</p>
+            </div>
+
+            <div class="info-card">
+                <h3>PM2.5</h3>
+                <p id="pm25">-- µg/m³</p>
+            </div>
+
+            <div class="info-card">
+                <h3>PM10</h3>
+                <p id="pm10">-- µg/m³</p>
+            </div>
+
+            <div class="info-card">
+                <h3>CO</h3>
+                <p id="co">-- µg/m³</p>
+            </div>
+
+            <div class="info-card">
+                <h3>NO₂</h3>
+                <p id="no2">-- µg/m³</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Ozone</h3>
+                <p id="ozone">-- µg/m³</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Temperature</h3>
+                <p id="temperature">-- °C</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Humidity</h3>
+                <p id="humidity">-- %</p>
+            </div>
+
+        </section>
+
+        <section class="recommendation">
+            <h2>Health Recommendations</h2>
+            <p id="healthAdvice">
+                Air quality recommendations will appear here.
+            </p>
+        </section>
+
+        <section class="aqi-scale">
+            <h2>AQI Reference Scale</h2>
+
+            <div class="scale good">0–50: Good</div>
+            <div class="scale moderate">51–100: Moderate</div>
+            <div class="scale sensitive">101–150: Unhealthy for Sensitive Groups</div>
+            <div class="scale unhealthy">151–200: Unhealthy</div>
+            <div class="scale very-unhealthy">201–300: Very Unhealthy</div>
+            <div class="scale hazardous">301–500: Hazardous</div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AI Air Quality Detector | Built with HTML, CSS and JavaScript</p>
+        <p>Air quality data provided by Open-Meteo</p>
+    </footer>
+
+    <script src="airquality.js"></script>
+
+</body>
+</html>
