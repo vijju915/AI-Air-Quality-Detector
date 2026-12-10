@@ -2,6 +2,8 @@
 
 A full-stack upgrade of the original HTML/CSS/JavaScript project.
 
+Founder-Vijay
+
 ## Features
 - City search and browser geolocation
 - Current US AQI, PM2.5, PM10, CO, NO2, ozone, temperature and humidity
