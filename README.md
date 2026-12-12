@@ -2,7 +2,7 @@
 
 A full-stack upgrade of the original HTML/CSS/JavaScript project.
 
-Founder-Vijay
+Author-Vijay
 
 ## Features
 - City search and browser geolocation
